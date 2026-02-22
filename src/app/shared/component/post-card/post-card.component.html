@@ -1,0 +1,11 @@
+<mat-card class="example-card w-100 h-100">
+  <mat-card-title>{{postObj.title}}</mat-card-title>
+
+  <mat-card-content>
+    <p>{{postObj.content}}</p>
+  </mat-card-content>
+  <mat-card-actions>
+    <button (click)="onPostEdit(postObj)" mat-raised-button color="primary">edit</button>
+    <button (click)="onPostREmove(postObj.id)" mat-raised-button color="warn">remove</button>
+  </mat-card-actions>
+</mat-card>
